@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammed Leyis Alzin | Professional Footballer</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --blue-main: #00b4ff;
+      --blue-dark: #00162d;
+      --blue-soft: #0a2a4a;
+      --white: #eaf6ff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Orbitron', sans-serif;
+      background: radial-gradient(circle at top, #2c435a, #000000);
+      color: var(--white);
+      overflow-x: hidden;
+    }
+
+    /* ================= HERO ================= */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px 20px;
+      background: linear-gradient(135deg, rgba(0,180,255,0.25), rgba(0,60,120,0.25));
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: url('IMAGES/1.jpg') center/cover no-repeat;
+      opacity: 0.18;
+      z-index: 0;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 900px;
+    }
+
+    .hero h1 {
+      font-size: 3.8rem;
+      margin: 0;
+      text-shadow: 0 0 25px var(--blue-main);
+    }
+
+    .hero p {
+      margin-top: 14px;
+      font-size: 1.2rem;
+      color: #cceeff;
+    }
+
+    .hero .btns {
+      margin-top: 32px;
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 14px 28px;
+      border-radius: 30px;
+      text-decoration: none;
+      color: #00162d;
+      background: linear-gradient(135deg, #00d4ff, #00aaff);
+      font-weight: 700;
+      box-shadow: 0 10px 30px rgba(0,180,255,0.5);
+      transition: transform .3s, box-shadow .3s;
+    }
+
+    .btn:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 50px rgba(0,220,255,0.7);
+    }
+
+    /* ================= SECTIONS ================= */
+    section {
+      padding: 90px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 2.2rem;
+      margin-bottom: 40px;
+      color: var(--blue-main);
+      text-shadow: 0 0 15px var(--blue-main);
+    }
+
+    /* ================= PROFILE ================= */
+    .profile {
+      display: grid;
+      grid-template-columns: 380px 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .profile-img {
+      height: 480px;
+      border-radius: 24px;
+      background: url('IMAGES/2.jpg') center/cover no-repeat;
+      box-shadow: 0 25px 60px rgba(0,200,255,0.35);
+    }
+
+    .profile-info {
+      background: rgba(255,255,255,0.04);
+      padding: 30px;
+      border-radius: 24px;
+      border: 1px solid rgba(0,180,255,0.2);
+    }
+
+    .profile-info p {
+      line-height: 1.8;
+      color: #dff4ff;
+    }
+
+    /* ================= STATS ================= */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+      margin-top: 50px;
+    }
+
+    .stat {
+      text-align: center;
+      padding: 30px;
+      border-radius: 22px;
+      background: linear-gradient(180deg, rgba(0,200,255,0.15), rgba(0,40,80,0.2));
+      box-shadow: 0 20px 40px rgba(0,150,255,0.35);
+    }
+
+    .stat h3 {
+      font-size: 2.4rem;
+      margin: 0;
+      color: var(--blue-main);
+    }
+
+    .stat span {
+      font-size: .95rem;
+      color: #cceeff;
+    }
+
+    /* ================= GALLERY ================= */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 28px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      border-radius: 24px;
+      box-shadow: 0 20px 50px rgba(0,180,255,0.35);
+      transition: transform .4s, box-shadow .4s;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.08);
+      box-shadow: 0 30px 80px rgba(0,220,255,0.6);
+    }
+    .Teams{
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 28px;
+    }
+
+    .Teams img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      border-radius: 24px;
+      box-shadow: 0 20px 50px rgba(0,180,255,0.35);
+      transition: transform .4s, box-shadow .4s;
+    }
+
+    .Teams img:hover {
+      transform: scale(1.08);
+      box-shadow: 0 30px 80px rgba(0,220,255,0.6);
+    }
+
+    /* ================= VIDEO ================= */
+    .video iframe {
+      width: 100%;
+      max-width: 960px;
+      height: 520px;
+      border-radius: 28px;
+      border: none;
+      box-shadow: 0 30px 80px rgba(0,200,255,0.4);
+      display: block;
+      margin: auto;
+    }
+
+    /* ================= FOOTER ================= */
+    footer {
+      padding: 40px 20px;
+      text-align: center;
+      background: #000814;
+      color: #a6dfff;
+      font-size: .9rem;
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 900px) {
+      .profile {
+        grid-template-columns: 1fr;
+      }
+      .profile-img { height: 360px; }
+      .hero h1 { font-size: 2.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-content">
+      <h1>Muhammed Leyis Alzin</h1>
+      <p>Professional Footballer • Forward / Left Winger</p>
+      <div class="btns">
+        <a href="#profile" class="btn">Player Profile</a>
+        <a href="#gallery" class="btn">Gallery</a>
+        <a href="#video" class="btn">Highlights</a>
+         <a href="#Teams" class="btn">Transfers</a>
+      </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROFILE -->
+  <section id="profile">
+    <h2>About The Player</h2>
+    <div class="profile">
+      <div class="profile-img"></div>
+      <div class="profile-info">
+        <img src="images/6.jpg" alt="">
+        <p><strong>Full Name:</strong> Muhammed Leyis Alzin</p>
+        <p><strong>Date of Birth:</strong> January 10, 2001</p>
+        <p><strong>Nationality:</strong> Syrian / Turkish</p>
+        <p><strong>Height:</strong> 181 cm</p>
+        <p><strong>Preferred Foot:</strong> Right</p>
+        <p>An explosive attacking player known for pace, positioning, and clinical finishing. Comfortable as a central forward or cutting inside from the left wing.</p>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><h3>24</h3><span>Age</span></div>
+      <div class="stat"><h3>15</h3><span>Goals</span></div>
+      <div class="stat"><h3>TFF</h3><span>Professional Leagues</span></div>
+      <div class="stat"><h3>70</h3><span>KG</span></div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="Teams">
+    <h2>Transfers</h2>
+    <div class="Teams">
+        <img src="IMAGES/KO.png" alt="">
+      <img src="IMAGES/TARSU.png" alt="">
+      <img src="IMAGES/A.png" alt="">
+      <img src="IMAGES/O.png" alt="">
+      <img src="IMAGES/K.png" alt="">
+      <img src="IMAGES/D.png" alt="">
+   
+    </div>
+  </section>
+    <section id="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery">
+      <img src="IMAGES/zonguldak1.JPG" alt="">
+      <img src="IMAGES/zonguldak2.JPG" alt="">
+      <img src="IMAGES/zonguldak3.JPEG" alt="">
+      <img src="IMAGES/zonguldak4.JPG" alt="">
+      <img src="IMAGES/zonguldak5.JPG" alt="">
+    <img src="IMAGES/zonguldak6.JPG" alt="">
+    <img src="IMAGES/zonguldak7.JPEG" alt="">
+    <img src="IMAGES/tarsus1.jpg" alt="">
+    </div>
+  </section>
+
+  <!-- VIDEO -->
+  <section id="video" class="video">
+    <h2>Highlights</h2>
+
+   
+    <iframe src="https://www.youtube.com/embed/3tygxRToQBs" allowfullscreen></iframe>
+
+    
+      <h2>Watch More On Youtube</h2>
+  </section>
+
+    <!-- SOCIAL LINKS -->
+  <section id="social">
+    <h2>Follow Me</h2>
+    <div style="display:flex; justify-content:center; gap:30px; flex-wrap:wrap; margin-top:30px;">
+      <a href="https://www.instagram.com/mohammadlithalzin" target="_blank" class="btn">Instagram</a>
+      <a href="https://www.tiktok.com/@leyis77" target="_blank" class="btn">TikTok</a>
+      <a href="https://youtube.com/@leyis7717" target="_blank" class="btn">YouTube</a>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Muhammed Leyis Alzin • Professional Football Portfolio
+  </footer>
+
+</body>
+</html>
